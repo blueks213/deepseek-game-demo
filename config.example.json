@@ -1,0 +1,21 @@
+{
+  "recordings": "local/inbox",
+  "work": "local/studio",
+  "ffmpeg_bin": "",
+  "capture": "folder",
+  "obs_port": 4455,
+  "poll_seconds": 5,
+  "stable_seconds": 90,
+  "roi": [0, 0, 1, 1],
+  "step_seconds": 2,
+  "threshold": 0.93,
+  "min_seconds": 120,
+  "lead_seconds": 6,
+  "tail_seconds": 6,
+  "ai_roi": null,
+  "allow_ai": false,
+  "upload_command": [],
+  "platform": "",
+  "auto_upload": false,
+  "approved_destination": ""
+}

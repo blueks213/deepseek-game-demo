@@ -8,3 +8,11 @@ __pycache__/
 *.webp
 *.log
 *.key
+local/
+config.local.json
+*.mkv
+*.mp4
+*.ts
+*.flv
+*.mov
+*.part
