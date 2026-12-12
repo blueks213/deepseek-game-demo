@@ -1,0 +1,10 @@
+.venv/
+.env*
+__pycache__/
+*.sqlite*
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.log
+*.key
